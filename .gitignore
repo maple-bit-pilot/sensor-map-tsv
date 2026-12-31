@@ -1,0 +1,10 @@
+.env.*.local
+Thumbs.db
+build/
+target/
+.idea/
+.env.local
+*.log
+node_modules/
+dist/
+.DS_Store

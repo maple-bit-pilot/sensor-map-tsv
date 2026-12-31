@@ -1,0 +1,1 @@
+Reads a YAML file pairing thermal sensor tags with webpack bundle sizes and writes a treemap-ready TSV to stdout. Consecutive identical entries are collapsed automatically.
